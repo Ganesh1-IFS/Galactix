@@ -1,0 +1,33 @@
+{
+    "status_code": 200,
+    "full_response_log": {
+        "candidates": [
+            {
+                "content": {
+                    "parts": [
+                        {
+                            "text": "Ready to unlock the"
+                        }
+                    ],
+                    "role": "model"
+                },
+                "finishReason": "MAX_TOKENS",
+                "index": 0
+            }
+        ],
+        "usageMetadata": {
+            "promptTokenCount": 15,
+            "candidatesTokenCount": 4,
+            "totalTokenCount": 161,
+            "promptTokensDetails": [
+                {
+                    "modality": "TEXT",
+                    "tokenCount": 15
+                }
+            ],
+            "thoughtsTokenCount": 142
+        },
+        "modelVersion": "gemini-2.5-flash",
+        "responseId": "VQ5BacKlGcOzjuMPlpqpoQk"
+    }
+}

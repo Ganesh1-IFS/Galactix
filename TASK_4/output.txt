@@ -1,0 +1,6 @@
+**Prompt:** Write a short, encouraging message about learning Python for AI/ML.
+
+---
+
+**AI Generated Message:**
+Ready to dive into
